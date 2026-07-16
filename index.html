@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXE | Fashion & Lifestyle Store</title>
+    <meta name="description" content="Modern fashion and lifestyle e-commerce website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">LUXE</a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-slider container">
+          <div class="hero-slide active">
+            <div class="hero-content">
+              <p class="eyebrow">New Season Arrival</p>
+              <h1>Elevated style for everyday living.</h1>
+              <p>Discover statement pieces, timeless essentials, and effortless accessories.</p>
+              <div class="hero-actions">
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+                <a href="#featured" class="btn btn-secondary">Explore Collection</a>
+              </div>
+            </div>
+            <div class="hero-media">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Fashion model" />
+            </div>
+          </div>
+          <div class="hero-slide">
+            <div class="hero-content">
+              <p class="eyebrow">Limited Offer</p>
+              <h1>Save up to 50% on premium essentials.</h1>
+              <p>From sleek bags to bold outerwear, refresh your wardrobe with confidence.</p>
+              <div class="hero-actions">
+                <a href="products.html" class="btn btn-primary">Shop Sale</a>
+                <a href="#reviews" class="btn btn-secondary">Read Reviews</a>
+              </div>
+            </div>
+            <div class="hero-media">
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Fashion lifestyle" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="discount-banner">
+        <div class="container">
+          <p>Free shipping over $75 and extra 15% off first order. Use code FASHION15.</p>
+        </div>
+      </section>
+
+      <section class="categories section" id="featured">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Shop by Category</p>
+            <h2>Featured Categories</h2>
+          </div>
+          <div class="category-grid">
+            <article class="category-card">
+              <h3>Women</h3>
+              <p>Elegant dresses, chic layers, and tailored essentials.</p>
+            </article>
+            <article class="category-card">
+              <h3>Men</h3>
+              <p>Modern staples for work, travel, and weekend plans.</p>
+            </article>
+            <article class="category-card">
+              <h3>Accessories</h3>
+              <p>Bold bags, refined jewelry, and practical pieces.</p>
+            </article>
+            <article class="category-card">
+              <h3>Footwear</h3>
+              <p>Comfort meets style in every step with premium materials.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Best Picks</p>
+            <h2>Featured Products</h2>
+          </div>
+          <div class="products-grid" id="featured-products-grid"></div>
+        </div>
+      </section>
+
+      <section class="section alt-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Popular Choice</p>
+            <h2>Best Sellers</h2>
+          </div>
+          <div class="products-grid" id="best-sellers-grid"></div>
+        </div>
+      </section>
+
+      <section class="section stats-section">
+        <div class="container stats-grid">
+          <div class="stat-card">
+            <h3 class="counter" data-target="12000">0</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="counter" data-target="98">0</h3>
+            <p>Positive Reviews</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="counter" data-target="24">0</h3>
+            <p>Hour Dispatch</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="counter" data-target="15">0</h3>
+            <p>Global Stores</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Testimonials</p>
+            <h2>What Customers Say</h2>
+          </div>
+          <div class="reviews-grid">
+            <article class="review-card">
+              <p>“The quality is amazing and the styling feels very premium. Delivery was effortless.”</p>
+              <h3>Sarah M.</h3>
+            </article>
+            <article class="review-card">
+              <p>“I love how easy the shopping experience is, and the products look even better in real life.”</p>
+              <h3>Daniel R.</h3>
+            </article>
+            <article class="review-card">
+              <p>“Great selection, friendly support, and super stylish pieces for every season.”</p>
+              <h3>Amira L.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section newsletter-section">
+        <div class="container newsletter-card">
+          <div>
+            <p class="eyebrow">Stay Updated</p>
+            <h2>Join our newsletter for exclusive offers.</h2>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Quick Help</p>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Do you ship internationally?</summary>
+              <p>Yes, we ship to many countries with reliable delivery services.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What is your return policy?</summary>
+              <p>You can return unused items within 30 days for a refund or exchange.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I track my order?</summary>
+              <p>Absolutely, tracking details are sent as soon as your order ships.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <h3>LUXE</h3>
+          <p>Fashion & lifestyle essentials crafted for modern living.</p>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+    <div class="modal" id="popupModal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">×</button>
+        <h3>Subscribe & get 10% off</h3>
+        <p>Join our list and receive exclusive offers and first look at new arrivals.</p>
+        <button class="btn btn-primary" id="modalSubscribe">Join Now</button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

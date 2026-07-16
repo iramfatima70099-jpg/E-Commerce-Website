@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | LUXE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">LUXE</a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main class="container page-section">
+      <section class="about-hero">
+        <div>
+          <p class="eyebrow">Our Story</p>
+          <h1>Style that supports everyday confidence.</h1>
+          <p>LUXE is a fashion and lifestyle destination built around quality, creativity, and timeless design.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="About us" />
+      </section>
+
+      <section class="section">
+        <div class="about-grid">
+          <article class="card">
+            <h3>Crafted with Care</h3>
+            <p>Every piece is carefully chosen to balance comfort, style, and durability.</p>
+          </article>
+          <article class="card">
+            <h3>Designed for Modern Life</h3>
+            <p>From workdays to weekend plans, our collections move effortlessly with you.</p>
+          </article>
+          <article class="card">
+            <h3>Community First</h3>
+            <p>We believe in building a fashion experience that feels personal and inclusive.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <h3>LUXE</h3>
+          <p>Fashion & lifestyle essentials crafted for modern living.</p>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
